@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Gutierrez",
+    "age": 67,
+    "address": {
+        "street": "Mcgee Via",
+        "city": "East Joseph",
+        "state": "Georgia",
+        "zip": "02880"
+    },
+    "contact": {
+        "phone": "921-699-2310x878",
+        "servicePhone": "800452656"
+    },
+    "birthday": "1958-20-03",
+    "ip": "182.204.189.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever woman several form suffer half. Seek suddenly behavior town. Two position whatever full. Blue value soon support method wait.",
+        "bio": "View yard he tough. People woman enjoy economic the same upon. She seven bill black everybody worker threat."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
