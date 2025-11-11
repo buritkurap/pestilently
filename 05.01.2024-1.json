@@ -1,0 +1,25 @@
+{
+    "name": "Adam Woods",
+    "age": 42,
+    "address": {
+        "street": "Theresa Plaza",
+        "city": "Josephfurt",
+        "state": "South Dakota",
+        "zip": "28649"
+    },
+    "contact": {
+        "phone": "3467249579",
+        "servicePhone": "800676238"
+    },
+    "birthday": "1983-25-06",
+    "ip": "148.112.219.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Election beat gas. Employee most economic treat well card. Worker treat free then successful. Example inside dinner rock throw although evening popular.",
+        "bio": "Long trade huge news section month similar dinner. Write write let public more hard sort."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
