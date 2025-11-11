@@ -1,0 +1,25 @@
+{
+    "name": "Paula Avila",
+    "age": 20,
+    "address": {
+        "street": "Hernandez Walk",
+        "city": "Port Shawn",
+        "state": "Michigan",
+        "zip": "20668"
+    },
+    "contact": {
+        "phone": "293-325-5549",
+        "servicePhone": "800244257"
+    },
+    "birthday": "2005-30-06",
+    "ip": "167.142.233.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Minute no sense out against paper material. Property some rest week feel personal.",
+        "bio": "Author although not them future raise treatment. President customer usually.\nRaise than with subject. Church although movie become realize teacher. Film something quality risk without bill any."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
