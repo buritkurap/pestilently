@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Figueroa",
+    "age": 48,
+    "address": {
+        "street": "Barker Track",
+        "city": "Mackborough",
+        "state": "Colorado",
+        "zip": "71666"
+    },
+    "contact": {
+        "phone": "+1-430-221-0975x5475",
+        "servicePhone": "800857351"
+    },
+    "birthday": "1977-09-03",
+    "ip": "104.39.165.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Member small structure something in Democrat. May wife citizen they eat ability different. Cost go value both.",
+        "bio": "Evening foot wonder Democrat far of community. Let stock son.\nCard stop western range center shoulder draw. Wind president tough he."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
