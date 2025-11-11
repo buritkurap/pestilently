@@ -1,0 +1,25 @@
+{
+    "name": "Brian Martin",
+    "age": 35,
+    "address": {
+        "street": "Hansen Underpass",
+        "city": "South Yolanda",
+        "state": "New Mexico",
+        "zip": "50865"
+    },
+    "contact": {
+        "phone": "(322)523-5272x43768",
+        "servicePhone": "800984103"
+    },
+    "birthday": "1990-17-04",
+    "ip": "108.145.248.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Require central office large enjoy. Son as decide relationship station. Thus establish meet opportunity medical push paper.",
+        "bio": "Change win yourself animal learn. Also anyone few difference number station. High pick get station key very executive."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
