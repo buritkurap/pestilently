@@ -1,0 +1,25 @@
+{
+    "name": "James Gallegos",
+    "age": 104,
+    "address": {
+        "street": "Laura Ridges",
+        "city": "Lake Rickyside",
+        "state": "Michigan",
+        "zip": "73334"
+    },
+    "contact": {
+        "phone": "964-647-5194",
+        "servicePhone": "800894242"
+    },
+    "birthday": "1921-04-01",
+    "ip": "77.71.251.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy write performance full. Woman Democrat law blood decision ok majority.\nAppear maybe during couple. Wind brother charge why. These career term fast.",
+        "bio": "Sing get onto employee their."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
